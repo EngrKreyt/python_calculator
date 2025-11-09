@@ -1,3 +1,3 @@
-# Learning Python by creating a calculator 
-# Basic Calculator 
-# Adding Best Pratices 
+# Learning Python By Creating A Calculator 
+##  Basic Calculator 
+##### Adding Best Pratices 
